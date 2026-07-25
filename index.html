@@ -4,9 +4,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="landing.css">
     <title>Record Player Widget</title>
 </head>
 <body>
+    <div id="landing-page-wrapper">
+        <div id="canvas-wrapper">
+            <canvas id="canv" width="600" height="250"></canvas>
+        </div>
+        <div id="landing-content-wrapper">
+            <p id="balloons">🎈🎈🎈</p>
+            <p>here are some songs that remind me of you</p>
+            <button id="landing-btn">▷</button>
+        </div>
+    </div>
     <div id="wrapper">
     <div id="record-player">
         <div id="record">
@@ -43,5 +54,6 @@
     </ul>
     </div>
     <script src="script.js"></script>
+    <script src="curve.js"></script>
 </body>
 </html>

@@ -1,0 +1,65 @@
+#landing-page-wrapper {
+    height: 100%;
+    width: 100%;
+    background-color: beige;
+    display: block;
+    visibility: visible;
+    opacity: 1;
+    transition: opacity 2s linear;
+    position: fixed;
+    z-index: 4;
+    left: 0;
+    top: 0;
+}
+
+#landing-page-wrapper.close {
+    visibility: hidden;
+    opacity: 0;
+    transition: visibility 0s 0.5s, opacity 0.5s linear;
+}
+
+#canvas-wrapper {
+    justify-self: center;
+    animation: rotateFadeIn 2s;
+    top: 10;
+    margin-top: 100px;
+}
+
+#landing-content-wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-self: center;
+    gap: 12px;
+}
+
+#landing-content-wrapper p {
+    justify-self: center;
+}
+
+#balloons {
+    margin-left: 132px;
+}
+
+#landing-btn {
+    border: none;
+    border-radius: 10px;
+    background-color: hsl(197, 71%, 73%);
+    height: 30px;
+    width: 50px;
+    margin-left: 132px;
+}
+#landing-btn:hover {
+    background-color: rgb(109, 190, 223);
+}
+
+
+@keyframes rotateFadeIn {
+    from{
+        transform: rotateZ(-90deg);
+        opacity: 0%;
+    }
+    to {
+        transform: rotateZ(0deg);
+        opacity: 100%;
+    }
+}
